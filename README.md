@@ -1,8 +1,8 @@
 # What Your Smart Fridge Judges You For at 2 AM
 
 [![make.fun bounty](https://make.fun/badge/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054.svg)](https://make.fun/competitions/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
-[![rank](https://make.fun/badge/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054/bountyprojext/smart-fridge-103/rank.svg)](https://make.fun/competitions/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
-[![reward](https://make.fun/badge/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054/bountyprojext/smart-fridge-103/reward.svg)](https://make.fun/competitions/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
+[![rank](https://make.fun/badge/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054/bountyprojext/smart-fridge-103b/rank.svg)](https://make.fun/competitions/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
+[![reward](https://make.fun/badge/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054/bountyprojext/smart-fridge-103b/reward.svg)](https://make.fun/competitions/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
 
 An entry for the make.fun Growth bounty
 ["What Your Smart Fridge Judges You For at 2 AM"](https://make.fun/competitions/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054).
